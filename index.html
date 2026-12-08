@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d1021">
+  <meta name="description" content="Horizon Finance - painel de controle financeiro pessoal. Projeto acadêmico FIAP.">
+  <title>Horizon Finance | Visão geral</title>
+  <!-- Tailwind CSS v2: classes utilitárias e responsivas. O CSS local garante uma boa exibição mesmo sem internet. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegação lateral">
+      <a class="brand" href="#inicio" aria-label="Horizon Finance - início">
+        <span class="brand-symbol">H<span>↗</span></span>
+        <span class="brand-wordmark">horizon<span>finance.</span></span>
+      </a>
+      <div class="side-caption">PAINEL PRINCIPAL</div>
+      <nav class="nav-list" aria-label="Menu principal">
+        <a class="nav-link active flex items-center gap-3 rounded-xl" href="#inicio"><span class="nav-icon">▦</span> Visão geral</a>
+        <a class="nav-link flex items-center gap-3 rounded-xl" href="#movimentacoes"><span class="nav-icon">⇄</span> Transações</a>
+        <a class="nav-link flex items-center gap-3 rounded-xl" href="#analise"><span class="nav-icon">◴</span> Análises</a>
+        <a class="nav-link flex items-center gap-3 rounded-xl" href="#metas"><span class="nav-icon">◎</span> Minhas metas</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-help rounded-2xl">
+          <span class="help-glow">✦</span>
+          <strong>Seu dinheiro, seu futuro.</strong>
+          <p>Organize suas finanças e acompanhe cada conquista.</p>
+          <a href="#metas">Ver minhas metas <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="sidebar-footer">HG · Projeto acadêmico FIAP</div>
+      </div>
+    </aside>
+
+    <main id="inicio" class="main-content">
+      <header class="topbar flex items-center justify-between">
+        <div class="breadcrumb">Finanças <span>/</span> <strong>Visão geral</strong></div>
+        <div class="topbar-right flex items-center gap-3">
+          <span class="secure-label"><span class="secure-dot"></span> Ambiente demonstrativo</span>
+          <div class="avatar" aria-label="Perfil demonstrativo">HF</div>
+        </div>
+      </header>
+
+      <div class="content-container">
+        <section class="welcome" aria-labelledby="page-title">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> SEU CONTROLE FINANCEIRO</div>
+            <h1 id="page-title">Seu futuro começa <em>agora.</em></h1>
+            <p>Uma visão mais clara do seu dinheiro, todos os dias.</p>
+          </div>
+          <div class="period-tag">◷ <span>Dezembro de 2026</span></div>
+        </section>
+
+        <section class="summary-grid grid grid-cols-1 md:grid-cols-3 gap-4" aria-label="Resumo financeiro">
+          <article class="balance-card rounded-2xl">
+            <div class="balance-orb orb-one"></div><div class="balance-orb orb-two"></div>
+            <div class="card-head"><span>SALDO TOTAL</span><span class="card-top-icon">↗</span></div>
+            <div class="balance-amount"><span>R$</span> 12.480<span class="cents">,50</span></div>
+            <div class="balance-footer"><span class="balance-chip">↑ 8,2%</span><span>em relação ao mês anterior</span></div>
+            <span class="balance-watermark">H</span>
+          </article>
+          <article class="metric-card rounded-2xl">
+            <div class="metric-head"><span>RECEITAS DO MÊS</span><span class="metric-icon income-icon">↙</span></div>
+            <div class="metric-value">R$ 6.850<span>,00</span></div>
+            <div class="metric-bottom"><span class="positive">↑ 12,4%</span> <span>em relação a novembro</span></div>
+            <div class="metric-visual"><span class="visual-bar" style="height:36%"></span><span class="visual-bar" style="height:56%"></span><span class="visual-bar" style="height:40%"></span><span class="visual-bar" style="height:75%"></span><span class="visual-bar" style="height:64%"></span><span class="visual-bar" style="height:95%"></span><span class="visual-bar active-bar" style="height:83%"></span></div>
+          </article>
+          <article class="metric-card rounded-2xl">
+            <div class="metric-head"><span>DESPESAS DO MÊS</span><span class="metric-icon expense-icon">↗</span></div>
+            <div class="metric-value">R$ 3.290<span>,80</span></div>
+            <div class="metric-bottom"><span class="negative">↓ 5,1%</span> <span>menos gastos que novembro</span></div>
+            <div class="metric-visual expense-bars"><span class="visual-bar" style="height:73%"></span><span class="visual-bar" style="height:51%"></span><span class="visual-bar" style="height:68%"></span><span class="visual-bar" style="height:46%"></span><span class="visual-bar" style="height:63%"></span><span class="visual-bar" style="height:42%"></span><span class="visual-bar active-bar" style="height:55%"></span></div>
+          </article>
+        </section>
+
+        <div class="dashboard-grid">
+          <section id="analise" class="panel performance-panel rounded-2xl" aria-labelledby="chart-title">
+            <div class="panel-header flex items-start justify-between gap-3">
+              <div><div class="section-kicker">SUA EVOLUÇÃO</div><h2 id="chart-title">Fluxo financeiro</h2><p>Receitas e despesas nos últimos 6 meses</p></div>
+              <span class="panel-label">Últimos 6 meses</span>
+            </div>
+            <div class="legend"><span><i class="legend-dot purple"></i>Receitas</span><span><i class="legend-dot muted"></i>Despesas</span></div>
+            <div class="chart-wrap" role="img" aria-label="Gráfico ilustrativo: receitas cresceram de julho até dezembro e estão acima das despesas">
+              <div class="y-axis"><span>8 mil</span><span>6 mil</span><span>4 mil</span><span>2 mil</span><span>0</span></div>
+              <div class="chart-area">
+                <div class="gridlines"><span></span><span></span><span></span><span></span><span></span></div>
+                <svg class="line-chart" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true">
+                  <defs><linearGradient id="financeFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#8e65f6" stop-opacity=".22"/><stop offset="100%" stop-color="#8e65f6" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M 0 132 C 40 132, 55 104, 120 110 S 200 81, 240 88 S 320 48, 360 66 S 435 42, 480 48 S 558 16, 600 22 L 600 200 L 0 200 Z" fill="url(#financeFill)"/>
+                  <path d="M 0 132 C 40 132, 55 104, 120 110 S 200 81, 240 88 S 320 48, 360 66 S 435 42, 480 48 S 558 16, 600 22" fill="none" stroke="#946aff" stroke-width="3.5" stroke-linecap="round"/>
+                  <path d="M 0 160 C 45 160, 70 144, 120 150 S 195 122, 240 130 S 315 152, 360 138 S 435 105, 480 116 S 550 94, 600 105" fill="none" stroke="#54627f" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/>
+                  <circle cx="600" cy="22" r="5" fill="#946aff" stroke="#1b1e33" stroke-width="4"/>
+                </svg>
+                <div class="month-labels"><span>Jul</span><span>Ago</span><span>Set</span><span>Out</span><span>Nov</span><span>Dez</span></div>
+              </div>
+            </div>
+          </section>
+          <section class="panel spending-panel rounded-2xl" aria-labelledby="spending-title">
+            <div class="panel-header"><div class="section-kicker">SEUS HÁBITOS</div><h2 id="spending-title">Onde você gastou</h2><p>Distribuição das despesas</p></div>
+            <div class="donut-container"><div class="donut-chart" role="img" aria-label="Moradia 42%, alimentação 28%, transporte 18%, outros 12%"><div class="donut-inner"><small>Total gasto</small><strong>R$ 3.290</strong><small>neste mês</small></div></div></div>
+            <div class="category-list">
+              <div><span><i class="category-dot dot-one"></i>Moradia</span><strong>42%</strong></div>
+              <div><span><i class="category-dot dot-two"></i>Alimentação</span><strong>28%</strong></div>
+              <div><span><i class="category-dot dot-three"></i>Transporte</span><strong>18%</strong></div>
+              <div><span><i class="category-dot dot-four"></i>Outros</span><strong>12%</strong></div>
+            </div>
+          </section>
+        </div>
+
+        <div class="lower-grid">
+          <section id="movimentacoes" class="panel transactions-panel rounded-2xl" aria-labelledby="transactions-title">
+            <div class="panel-header flex items-start justify-between gap-3"><div><div class="section-kicker">ATIVIDADE RECENTE</div><h2 id="transactions-title">Últimas transações</h2><p>Seu dinheiro em movimento</p></div><span class="panel-label">Dezembro</span></div>
+            <div class="table-scroller"><table class="transactions-table"><thead><tr><th scope="col">DESCRIÇÃO</th><th scope="col">CATEGORIA</th><th scope="col">DATA</th><th scope="col" class="align-right">VALOR</th></tr></thead><tbody>
+              <tr><td><span class="transaction-name"><span class="transaction-icon t-income">↙</span><strong>Pagamento recebido</strong></span></td><td><span class="table-pill">Receitas</span></td><td>06 dez, 2026</td><td class="align-right amount-income">+ R$ 5.200,00</td></tr>
+              <tr><td><span class="transaction-name"><span class="transaction-icon t-food">◈</span><strong>Supermercado</strong></span></td><td><span class="table-pill">Alimentação</span></td><td>05 dez, 2026</td><td class="align-right">− R$ 286,40</td></tr>
+              <tr><td><span class="transaction-name"><span class="transaction-icon t-home">⌂</span><strong>Aluguel</strong></span></td><td><span class="table-pill">Moradia</span></td><td>03 dez, 2026</td><td class="align-right">− R$ 1.380,00</td></tr>
+              <tr><td><span class="transaction-name"><span class="transaction-icon t-ride">↗</span><strong>Transporte</strong></span></td><td><span class="table-pill">Transporte</span></td><td>02 dez, 2026</td><td class="align-right">− R$ 48,90</td></tr>
+            </tbody></table></div>
+          </section>
+          <section id="metas" class="panel goals-panel rounded-2xl" aria-labelledby="goals-title">
+            <div class="panel-header"><div class="section-kicker">OLHANDO PARA FRENTE</div><h2 id="goals-title">Minhas Metas</h2><p>Cada passo conta</p></div>
+            <div class="goal-item"><div class="goal-top"><span class="goal-icon">✧</span><div><strong>Reserva de emergência</strong><small>R$ 7.200 de R$ 10.000</small></div><span class="goal-percent">72%</span></div><div class="progress-track"><div class="progress-fill" style="width:72%"></div></div></div>
+            <div class="goal-item"><div class="goal-top"><span class="goal-icon second-goal">◈</span><div><strong>Minha próxima viagem</strong><small>R$ 1.800 de R$ 5.000</small></div><span class="goal-percent">36%</span></div><div class="progress-track"><div class="progress-fill secondary-fill" style="width:36%"></div></div></div>
+            <div class="goal-note">✦ &nbsp; Continue evoluindo. O futuro é construído hoje.</div>
+          </section>
+        </div>
+        <footer class="main-footer"><span>© 2026 Horizon Finance · Horizon Group</span><span>Protótipo acadêmico · Dados ilustrativos · FIAP</span></footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
